@@ -1,0 +1,33 @@
+{
+  "input": {
+    "maxFileSize": 50000000
+  },
+  "output": {
+    "filePath": "repomix-output.xml",
+    "style": "xml",
+    "parsableStyle": false,
+    "headerText": "This repository contains the source code for the Go port of repomix.\nrepomix packs repository contents into a single AI-friendly file.\n\nKey components:\n- cmd/pack/pack.go     — flag parsing and exec wiring\n- cmd/pack/output.go   — XML / Markdown / JSON / plain rendering\n- cmd/pack/search.go   — file discovery, include/ignore filtering\n- cmd/pack/ignore.go   — built-in default ignore patterns\n- cmd/pack/security.go — secret detection patterns\n- cmd/pack/git.go      — git change-frequency sorting\n\nRefer to README.md for usage and configuration details.\n",
+    "fileSummary": true,
+    "directoryStructure": true,
+    "files": true,
+    "removeEmptyLines": false,
+    "showLineNumbers": false,
+    "truncateBase64": true,
+    "git": {
+      "sortByChanges": true,
+      "sortByChangesMaxCommits": 100
+    }
+  },
+  "include": [],
+  "ignore": {
+    "useGitignore": true,
+    "useDotIgnore": true,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      "summary_rules.md"
+    ]
+  },
+  "security": {
+    "enableSecurityCheck": false
+  }
+}
